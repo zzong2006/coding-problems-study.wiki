@@ -28,4 +28,8 @@
 출력: 10   
 설명: "me"가 "time"의 postfix에 포함되므로, "time#bell#" 으로 표현할 수 있다.
 
-#### Solution
+#### [Solution of (4)](https://leetcode.com/problems/short-encoding-of-words/discuss/1095858/Python-Trie-solution-explained)
+postfix가 겹치는 단어는 지워질 수 있으므로, 모든 단어들을 뒤집어서 Trie 구조에 집어넣으면 된다. 
+모든 단어들을 넣은 다음, Trie의 root node부터 각 leaf node까지의 길이(단어 길이)를 모두 더하고, leaf node의 총 개수(# 개수)를 더해주면 된다.
+
+
