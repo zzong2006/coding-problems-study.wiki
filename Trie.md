@@ -21,10 +21,11 @@
 	* Trie에 포함된 전체 단어들에 대해서 한꺼번에 재귀로 계산할 수 있는가? (풀긴 풀었는데 코드를 다시 한번 생각)
 
 ### 4.[Short Encoding of Words](https://leetcode.com/problems/short-encoding-of-words/)
+주어진 단어들을 최대한 함축해서 표현하는 문제. 
 
-A valid encoding of an array of words is any reference string s and array of indices indices such that:
+#### 예시
+입력: words = ["time", "me", "bell"]    
+출력: 10   
+설명: "me"가 "time"의 postfix에 포함되므로, "time#bell#" 으로 표현할 수 있다.
 
-words.length == indices.length
-The reference string s ends with the '#' character.
-For each index indices[i], the substring of s starting from indices[i] and up to (but not including) the next '#' character is equal to words[i].
-Given an array of words, return the length of the shortest reference string s possible of any valid encoding of words.
+#### Solution
